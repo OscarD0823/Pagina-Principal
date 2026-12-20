@@ -13,7 +13,7 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=20261009-2">
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css?v=20261109-iris-familia">
+  <link rel="stylesheet" href="./styles.css?v=20261220-umbral">
   <script src="./animations.js?v=20261109-iris-familia" defer></script>
   <script src="./pwa.js?v=20261010-1" defer></script>
 </head>
@@ -53,7 +53,7 @@
   <main class="shell">
     <section class="intro" aria-labelledby="titulo-principal">
       <div><span class="intro-eyebrow">OSCARD0823 / PORTFOLIO</span><h1 id="titulo-principal">Proyectos<span class="title-dot" aria-hidden="true">.</span></h1></div>
-      <div class="collection-count" aria-label="18 proyectos en total"><span class="count-line" aria-hidden="true"></span><span class="count-value">18</span><span class="count-caption">EN TOTAL</span></div>
+      <div class="collection-count" aria-label="19 proyectos en total"><span class="count-line" aria-hidden="true"></span><span class="count-value">19</span><span class="count-caption">EN TOTAL</span></div>
     </section>
     <section id="documentos-beta" aria-labelledby="titulo-documentos-beta" tabindex="-1">
       <div class="collection-toolbar">
@@ -270,17 +270,17 @@
     <div class="collection-toolbar" id="coleccion" tabindex="-1">
       <div class="collection-controls">
         <div class="project-filters" role="group" aria-label="Filtrar proyectos" hidden>
-          <button class="filter-button" type="button" data-filter="all" aria-pressed="true"><svg aria-hidden="true"><use href="#grid-icon"/></svg>Todos<span>10</span></button>
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true"><svg aria-hidden="true"><use href="#grid-icon"/></svg>Todos<span>11</span></button>
           <button class="filter-button" type="button" data-filter="documentos" aria-pressed="false" title="PDF y diseño arquitectónico"><svg aria-hidden="true"><use href="#document-icon"/></svg>Documentos<span>2</span></button>
           <button class="filter-button" type="button" data-filter="sorteos" aria-pressed="false"><svg aria-hidden="true"><use href="#ticket-icon"/></svg>Sorteos<span>1</span></button>
           <button class="filter-button" type="button" data-filter="utilidades" aria-pressed="false"><svg aria-hidden="true"><use href="#utility-icon"/></svg>Utilidades<span>1</span></button>
-          <button class="filter-button" type="button" data-filter="juegos" aria-pressed="false"><svg aria-hidden="true"><use href="#game-icon"/></svg>Juegos<span>4</span></button>
+          <button class="filter-button" type="button" data-filter="juegos" aria-pressed="false"><svg aria-hidden="true"><use href="#game-icon"/></svg>Juegos<span>5</span></button>
           <button class="filter-button" type="button" data-filter="modding" aria-pressed="false"><svg aria-hidden="true"><use href="#code-icon"/></svg>Modding<span>2</span></button>
         </div>
         <span class="collection-label">COLECCIÓN</span>
         <a class="filter-button collection-view-link" href="#documentos-beta"><svg aria-hidden="true"><use href="#document-icon"/></svg>Documentos en beta</a>
       </div>
-      <output id="results-count" aria-live="polite" aria-atomic="true">10 proyectos</output>
+      <output id="results-count" aria-live="polite" aria-atomic="true">11 proyectos</output>
     </div>
     <section id="proyectos" class="project-grid" aria-label="Proyectos disponibles">
       <article class="project-card fortuna" data-project="fortuna" data-category="sorteos">
@@ -313,6 +313,19 @@
           <div class="title-row prisma-title"><img src="./assets/auralis-phantom.svg" width="42" height="42" alt="" loading="lazy"><h2>Auralis Caja Fantasma</h2></div>
           <p>Tus recompensas y módulos Brillantes de Once Human, organizados.</p>
           <div class="card-bottom"><span class="platform">WEB + PC + ANDROID</span><a class="project-link" href="https://oscard0823.github.io/auralis-caja-fantasma/" aria-label="Abrir la página de Auralis Caja Fantasma">Abrir página<svg aria-hidden="true"><use href="#arrow-up-right"/></svg></a></div>
+        </div>
+      </article>
+      <article id="umbral-de-ceniza" class="project-card umbral-card" data-project="umbral" data-category="juegos">
+        <div class="card-scene umbral-scene" aria-hidden="true">
+          <svg><use href="#game-icon"/></svg>
+        </div>
+        <div class="card-content">
+          <div class="title-row"><h2>Umbral de Ceniza</h2></div>
+          <p>Instalador de Ciudad del Puente para Minecraft Java. Extrae el ZIP de la campaña y ejecuta el instalador desde esa carpeta.</p>
+          <div class="card-bottom">
+            <span class="platform">WINDOWS</span>
+            <a class="project-link" href="./descargas/Instalar-UMBRAL.exe" download="Instalar UMBRAL.exe">Descargar instalador<svg aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          </div>
         </div>
       </article>
       <article class="project-card prisma" data-project="prisma" data-category="documentos">
