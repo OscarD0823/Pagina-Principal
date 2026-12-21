@@ -1,6 +1,6 @@
 const scopeURL = new URL(self.registration.scope);
 const cachePrefix = `oscar-project-portal:${scopeURL.pathname}:`;
-const cacheName = `${cachePrefix}20261220-umbral`;
+const cacheName = `${cachePrefix}20261220-umbral-instalador-2`;
 const assetPaths = [
   'index.html',
   'assets/iris-logo.svg',
