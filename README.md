@@ -10,6 +10,7 @@ Portada animada para los seis proyectos de OscarD0823, con identidad vectorial p
 | Documentos | Auralis Folio | https://oscard0823.github.io/auralis-folio/ |
 | Modding | SnowRunner Studio | https://github.com/OscarD0823/auralis-snowrunner |
 | Modding | RoadCraft Studio | https://github.com/OscarD0823/auralis-roadcraft |
+| Modding | Auralis NMS | https://github.com/OscarD0823/auralis-nms/releases/latest |
 | Utilidades | Lankdea | https://github.com/OscarD0823/auralis-lankdea |
 
 Los archivos públicos están en `dist/`. Es una página estática sin dependencias.

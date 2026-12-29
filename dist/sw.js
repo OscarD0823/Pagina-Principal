@@ -1,6 +1,6 @@
 const scopeURL = new URL(self.registration.scope);
 const cachePrefix = `oscar-project-portal:${scopeURL.pathname}:`;
-const cacheName = `${cachePrefix}20261221-umbral-instalador-4`;
+const cacheName = `${cachePrefix}20261228-auralis-nms`;
 const assetPaths = [
   'index.html',
   'assets/iris-logo.svg',
@@ -9,6 +9,7 @@ const assetPaths = [
   'assets/auralis-phantom.svg',
   'assets/auralis-snowrunner.svg',
   'assets/auralis-roadcraft.svg',
+  'assets/auralis-nms-hangar.jpg',
   'assets/auralis-lankdea.svg',
   'assets/auralis-frontier.svg',
   'assets/auralis-frontier-v14-preview.png',
