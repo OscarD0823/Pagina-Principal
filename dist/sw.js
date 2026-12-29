@@ -1,6 +1,6 @@
 const scopeURL = new URL(self.registration.scope);
 const cachePrefix = `oscar-project-portal:${scopeURL.pathname}:`;
-const cacheName = `${cachePrefix}20261228-auralis-nms`;
+const cacheName = `${cachePrefix}20261229-auralis-nms-0.4.1`;
 const assetPaths = [
   'index.html',
   'assets/iris-logo.svg',
