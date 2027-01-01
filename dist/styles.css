@@ -102,6 +102,7 @@ h1 { margin: 0; font-size: clamp(3rem, 5.8vw, 5.4rem); font-weight: 650; line-he
 .snow { --accent: #a9d7ff; --accent-rgb: 169,215,255; }
 .road { --accent: #ffc084; --accent-rgb: 255,192,132; }
 .auralis-nms { --accent: #f2a667; --accent-rgb: 242,166,103; }
+.nms-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .nms-scene { background: #271d17; }
 .nms-scene img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 68% 52%; }
 .lankdea { --accent: #d5a7ff; --accent-rgb: 213,167,255; }

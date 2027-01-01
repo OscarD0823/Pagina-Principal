@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="description" content="Edita guardados de No Man’s Sky en el navegador. Auralis NMS de OscarD0823.">
+    <title>Auralis NMS | Editor web</title>
+    <link href="styles.css" rel="stylesheet">
+    <script src="browser.js" defer></script>
+    <script src="renderer.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <button type="button" class="brand" data-nav="home" aria-label="Volver al hangar">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M18 2.5 33.5 18 18 33.5 2.5 18 18 2.5Z" stroke="currentColor" stroke-width="1.4"/><path d="m10 24 8-13 8 13M14 20h8m-4-9v-3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/></svg>
+        <span>AURALIS <strong>NMS</strong></span>
+      </button>
+      <div class="top-actions" id="top-actions"></div>
+      <span class="window-controls" aria-hidden="true"></span>
+    </header>
+    <div class="shell">
+      <aside class="sidebar" aria-label="Espacio de trabajo">
+        <nav id="navigation" aria-label="Secciones del editor"></nav>
+        <div id="sidebar-bottom" class="sidebar-bottom"></div>
+      </aside>
+      <main id="workspace" tabindex="-1" aria-label="Editor de No Man’s Sky">
+        <div class="loading">Cargando el hangar…</div>
+      </main>
+    </div>
+    <footer id="status" class="statusbar"></footer>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
